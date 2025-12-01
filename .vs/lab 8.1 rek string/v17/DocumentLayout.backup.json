@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32816AD9-CA0C-4C8B-B5B3-FCBD0C0335A1}|lab 8.1 rek string\\lab 8.1 rek string.vcxproj|C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\lab 8.1 rek string\\lab 8.1 rek string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{32816AD9-CA0C-4C8B-B5B3-FCBD0C0335A1}|lab 8.1 rek string\\lab 8.1 rek string.vcxproj|solutionrelative:lab 8.1 rek string\\lab 8.1 rek string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1977B678-4F29-E28F-0B01-23F92C682BEF}|UnitTest lab 8.1\\UnitTest lab 8.1.vcxproj|C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\UnitTest lab 8.1\\UnitTest lab 8.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1977B678-4F29-E28F-0B01-23F92C682BEF}|UnitTest lab 8.1\\UnitTest lab 8.1.vcxproj|solutionrelative:UnitTest lab 8.1\\UnitTest lab 8.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest lab 8.1.cpp",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\UnitTest lab 8.1\\UnitTest lab 8.1.cpp",
+              "RelativeDocumentMoniker": "UnitTest lab 8.1\\UnitTest lab 8.1.cpp",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\UnitTest lab 8.1\\UnitTest lab 8.1.cpp",
+              "RelativeToolTip": "UnitTest lab 8.1\\UnitTest lab 8.1.cpp",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T17:14:28.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab 8.1 rek string.cpp",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\lab 8.1 rek string\\lab 8.1 rek string.cpp",
+              "RelativeDocumentMoniker": "lab 8.1 rek string\\lab 8.1 rek string.cpp",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 8.1 rek string\\lab 8.1 rek string\\lab 8.1 rek string.cpp",
+              "RelativeToolTip": "lab 8.1 rek string\\lab 8.1 rek string.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T17:10:43.274Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
